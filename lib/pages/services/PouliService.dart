@@ -3,8 +3,7 @@ import 'package:http/http.dart' as http;
 
 class PouliService {
   // 1. Replace with your actual OpenRouter API Key
-  final String _apiKey =
-      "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";
+  final String _apiKey = "YOUR_OPENROUTER_API_KEY";
   final String _url = "https://openrouter.ai/api/v1/chat/completions";
 
   // Detailed instructions for the AI personality and restrictions
