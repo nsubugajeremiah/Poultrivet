@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "992823239775",
+    "project_id": "poulvet-9a37a",
+    "storage_bucket": "poulvet-9a37a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992823239775:android:88f2b761abe9fd876be7ea",
+        "android_client_info": {
+          "package_name": "com.example.poulvet"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE9JIRJtacRKukWHhDjgsNu-Nmgef5aTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
